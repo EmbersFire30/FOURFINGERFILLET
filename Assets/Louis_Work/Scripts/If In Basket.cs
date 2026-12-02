@@ -20,36 +20,71 @@ public class IfInBasket : MonoBehaviour
         
     }
 
-    private void OnTriggerEnter(Collider other)
+    private void OnTriggerEnter2D(Collider2D other)
     {
-        if (other.CompareTag("Fruit"))
+        //if (other.CompareTag("Fruit"))
+        //{
+        //    Fruit++;
+        //    PlayerPrefs.SetFloat("Fruit", Fruit);
+        //}
+
+        //if (other.CompareTag("Carbs"))
+        //{
+        //    Carbs++;
+        //    PlayerPrefs.SetFloat("Carbs", Fruit);
+        //}
+
+        //if (other.CompareTag("Protein"))
+        //{
+        //    Protein++;
+        //    PlayerPrefs.SetFloat("Protein", Fruit);
+        //}
+
+        //if (other.CompareTag("Dairy"))
+        //{
+        //    Dairy++;
+        //    PlayerPrefs.SetFloat("Dairy", Fruit);
+        //}
+
+        //if (other.CompareTag("Sugar"))
+        //{
+        //    Sugar++;
+        //    PlayerPrefs.SetFloat("Sugar", Fruit);
+        //}
+
+        if (other.CompareTag("Basket") && CompareTag("Fruit"))
         {
             Fruit++;
             PlayerPrefs.SetFloat("Fruit", Fruit);
+            Debug.Log("Fruit is " + Fruit);
         }
 
-        if (other.CompareTag("Carbs"))
+        if (other.CompareTag("Basket") && CompareTag("Carbs"))
         {
             Carbs++;
-            PlayerPrefs.SetFloat("Carbs", Fruit);
+            PlayerPrefs.SetFloat("Carbs", Carbs);
+            Debug.Log("Carbs are " + Carbs);
         }
 
-        if (other.CompareTag("Protein"))
+        if (other.CompareTag("Basket") && CompareTag("Protein"))
         {
             Protein++;
-            PlayerPrefs.SetFloat("Protein", Fruit);
+            PlayerPrefs.SetFloat("Protein", Protein);
+            Debug.Log("Protein is " + Protein);
         }
 
-        if (other.CompareTag("Dairy"))
+        if (other.CompareTag("Basket") && CompareTag("Dairy"))
         {
             Dairy++;
-            PlayerPrefs.SetFloat("Dairy", Fruit);
+            PlayerPrefs.SetFloat("Dairy", Dairy);
+            Debug.Log("Dairy is " + Dairy);
         }
 
-        if (other.CompareTag("Sugar"))
+        if (other.CompareTag("Basket") && CompareTag("SUGAH"))
         {
             Sugar++;
-            PlayerPrefs.SetFloat("Sugar", Fruit);
+            PlayerPrefs.SetFloat("Sugar", Sugar);
+            Debug.Log("Sugars are " + Sugar);
         }
     }
 }

@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 2412975119617913565}
   - component: {fileID: 995113937416649315}
   - component: {fileID: 5412160726467371173}
+  - component: {fileID: 2376744458875924234}
   m_Layer: 0
   m_Name: Milk
   m_TagString: Dairy
@@ -84,7 +85,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -8780945313484748831, guid: 88329858e3e70864abfa27f79fde3df9, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 97bd15fd913e3b84b88d0743fc9bf8c3, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -171,3 +172,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Food
   destroyBelowY: -6
   foodGroup: 3
+--- !u!114 &2376744458875924234
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2958464351711639583}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 18205e5210055f84bb1bf72528070ccf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::IfInBasket
+  Fruit: 0
+  Carbs: 0
+  Protein: 0
+  Dairy: 0
+  Sugar: 0

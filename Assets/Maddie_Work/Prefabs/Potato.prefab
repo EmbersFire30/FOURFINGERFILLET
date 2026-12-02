@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 9222555340644753068}
   - component: {fileID: 3343656637761169286}
   - component: {fileID: 3999845675825381457}
+  - component: {fileID: 9010428527538203542}
   m_Layer: 0
   m_Name: Potato
   m_TagString: Carbs
@@ -84,7 +85,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -5661783315169486296, guid: 482de258608055b498d993b52ca8e427, type: 3}
+  m_Sprite: {fileID: 21300000, guid: d6c4ee7922ea59e429d13f3b7f22ec5b, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -171,3 +172,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Food
   destroyBelowY: -6
   foodGroup: 1
+--- !u!114 &9010428527538203542
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5774943731126422711}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 18205e5210055f84bb1bf72528070ccf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::IfInBasket
+  Fruit: 0
+  Carbs: 0
+  Protein: 0
+  Dairy: 0
+  Sugar: 0
