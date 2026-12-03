@@ -40,6 +40,7 @@ public class FoodSpawnerLS : MonoBehaviour
     void Start()
     {
         Fruit = PlayerPrefs.GetFloat("Fruit");
+        Debug.Log("Fruit");
         Carbs = PlayerPrefs.GetFloat("Carbs");
         Protein = PlayerPrefs.GetFloat("Protein");
         Dairy = PlayerPrefs.GetFloat("Dairy");

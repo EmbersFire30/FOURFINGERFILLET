@@ -99,7 +99,7 @@ public class ItemMovement : MonoBehaviour
 
     public void Place()
     {
-        Debug.Log("PLACE ME MOMMY");
+        //Debug.Log("PLACE ME MOMMY");
 
         if (Input.GetKeyDown(KeyCode.Space))
         {

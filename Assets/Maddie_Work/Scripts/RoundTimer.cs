@@ -1,13 +1,13 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using TMPro;
-using UnityEngine.UIElements;
 
 public class RoundTimer : MonoBehaviour
 {
     [SerializeField] private float roundLength = 30f;
     [SerializeField] private string nextSceneName = "SandwichScene";
     [SerializeField] private TMP_Text timerText;
+
     Scene CurrentScene;
 
     private float timeLeft;
@@ -39,15 +39,6 @@ public class RoundTimer : MonoBehaviour
 
             SceneManager.LoadScene("Main Scene");
 
-            //The Following is if we include the sandwich scene:
-            //if (CurrentScene.name == "SandwichScene")
-            //{
-            //    SceneManager.LoadScene("Main Scene");
-            //}
-            //else
-            //{
-            //    SceneManager.LoadScene(nextSceneName);
-            //}
         }
     }
 }

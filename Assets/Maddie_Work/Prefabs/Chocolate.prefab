@@ -31,7 +31,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 15.07, y: -0.98184, z: 0}
-  m_LocalScale: {x: 4.1334, y: 4.1334, z: 4.1334}
+  m_LocalScale: {x: 1.3227, y: 1.3227, z: 1.3227}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -130,7 +130,7 @@ CircleCollider2D:
   m_CompositeOperation: 0
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
-  m_Radius: 0.2
+  m_Radius: 0.625
 --- !u!50 &3343656637761169286
 Rigidbody2D:
   serializedVersion: 5
@@ -171,7 +171,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Food
   destroyBelowY: -6
-  foodGroup: 1
+  foodGroup: 5
 --- !u!114 &9010428527538203542
 MonoBehaviour:
   m_ObjectHideFlags: 0
