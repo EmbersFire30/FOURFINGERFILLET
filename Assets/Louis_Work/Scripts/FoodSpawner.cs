@@ -1,4 +1,6 @@
+using NUnit.Framework;
 using UnityEngine;
+using System.Collections.Generic;
 
 public class FoodSpawnerLS : MonoBehaviour
 {
@@ -23,11 +25,16 @@ public class FoodSpawnerLS : MonoBehaviour
     public GameObject SugarPrefab;
     public Transform SugarSpawn;
 
-    public float[] Fruits;
-    public float[] Carb;
-    public float[] Proteins;
-    public float[] Dairies;
-    public float[] Sugars; 
+
+    [SerializeField] List<float> Fruits = new List<float>();
+
+    [SerializeField] List<float> Carb = new List<float>();
+
+    [SerializeField] List<float> Proteins = new List<float>();
+
+    [SerializeField] List<float> Dairies = new List<float>();
+
+    [SerializeField] List<float> Sugars = new List<float>();
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -37,6 +44,16 @@ public class FoodSpawnerLS : MonoBehaviour
         Protein = PlayerPrefs.GetFloat("Protein");
         Dairy = PlayerPrefs.GetFloat("Dairy");
         Sugar = PlayerPrefs.GetFloat("Sugar");
+
+        Fruits.Add(Fruit);
+
+        Carb.Add(Carbs);
+
+        Proteins.Add(Protein); 
+        
+        Dairies.Add(Dairy);
+
+        Sugars.Add(Sugar);
 
         foreach (var f in Fruits)
         {

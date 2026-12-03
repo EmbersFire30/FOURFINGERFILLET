@@ -14,8 +14,8 @@ public class ItemMovement : MonoBehaviour
     public float ApRotate;
     public bool CanMove;
     public bool IsSelected;
-    public ScoreCalc Score;
     Vector3 TempBin;
+    public AudioSource ClickSounds;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -24,9 +24,9 @@ public class ItemMovement : MonoBehaviour
         //ApTransform = new Vector3(Apx, Apy, Apz);
         Apy = 2.5f;
         CanMove = true;
-        Score = GameObject.Find("ScoreObject").GetComponent<ScoreCalc>();
         FruitObjects = GameObject.FindGameObjectsWithTag("Fruit");
         TempBin = new Vector3(8f, 0.5f, -8f);
+        ClickSounds = GameObject.Find("ClickAudio").GetComponent<AudioSource>();
     }
 
     // Update is called once per frame
@@ -105,11 +105,7 @@ public class ItemMovement : MonoBehaviour
         {
             StartCoroutine(SetNull());
 
-            if (CurrentFood.CompareTag("Fruit"))
-            {
-                Score.Fruit += 1f;
-                Score.Variables();
-            }
+            ClickSounds.Play();
         }
     }
 
@@ -137,7 +133,10 @@ public class ItemMovement : MonoBehaviour
         yield return new WaitForSeconds(0.5f);
 
         IsSelected = false;
-        //CurrentFood = null;
+
+        CurrentFood = null;
+
+        //yield return null;
     }
 
     IEnumerator ResetFood()

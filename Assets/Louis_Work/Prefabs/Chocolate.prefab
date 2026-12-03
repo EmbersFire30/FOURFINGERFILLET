@@ -81,9 +81,10 @@ GameObject:
   m_Component:
   - component: {fileID: 2686916881646789263}
   - component: {fileID: 6061926719723449780}
+  - component: {fileID: 3602998400640249156}
   m_Layer: 0
   m_Name: Renderer
-  m_TagString: Untagged
+  m_TagString: SUGAH
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -162,6 +163,27 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!65 &3602998400640249156
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2976961505133367021}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1.0000002, z: 0.20000005}
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1 &3597422045160292286
 GameObject:
   m_ObjectHideFlags: 0
@@ -313,7 +335,7 @@ MonoBehaviour:
   ApRotate: 0
   CanMove: 0
   IsSelected: 0
-  Score: {fileID: 0}
+  ClickSounds: {fileID: 0}
 --- !u!114 &198579013163212952
 MonoBehaviour:
   m_ObjectHideFlags: 0
